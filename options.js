@@ -20,6 +20,7 @@ window.STUDIO_OPTIONS = {
       "Chubby",
       "Curvy",
       "Plus-size",
+      "Voluptuous",
       "Plush / soft full-figured",
       "Full-figured",
       "Athletic"
@@ -27,19 +28,23 @@ window.STUDIO_OPTIONS = {
     "figure": [
       "User-defined / natural",
       "Hourglass",
+      "Inverted Hourglass",
       "Pear-shaped",
       "Apple-shaped",
       "Rectangle",
+      "Oval",
       "Inverted triangle"
     ],
     "skin": [
       "User-defined",
+      "Very Fair",
       "Fair",
       "Light",
       "Medium",
       "Olive",
       "Tan",
       "Deep brown",
+      "Dusky",
       "Dark"
     ],
     "hair": [
@@ -69,6 +74,8 @@ window.STUDIO_OPTIONS = {
       "Crop top",
       "T-shirt",
       "Blouse",
+      "Bra",
+      "Lingerie",
       "Shirt",
       "Body-hugging bodysuit",
       "Saree blouse",
@@ -85,6 +92,8 @@ window.STUDIO_OPTIONS = {
       "Not specified",
       "Fitted jeans",
       "Leggings",
+      "Panty",
+      "Lingerie",
       "Mini skirt",
       "Midi skirt",
       "Maxi skirt",
@@ -145,7 +154,8 @@ window.STUDIO_OPTIONS = {
       "Custom fabric"
     ],
     "fit": [
-      "Body-hugging / skin-tight",
+      "Body-hugging",
+      "Skin-tight",
       "Fitted but comfortable",
       "Tailored",
       "Relaxed",
@@ -314,6 +324,8 @@ window.STUDIO_OPTIONS = {
     "topPattern": [
       "Solid colour",
       "Floral print",
+      "Single side floral print",
+      "Double side floral print",
       "Geometric print",
       "Abstract print",
       "Stripes",
@@ -326,6 +338,8 @@ window.STUDIO_OPTIONS = {
     "bottomPattern": [
       "Solid colour",
       "Floral print",
+      "Single side floral print",
+      "Double side floral print",
       "Geometric print",
       "Abstract print",
       "Stripes",
@@ -343,6 +357,7 @@ window.STUDIO_OPTIONS = {
     ],
     "waist": [
       "Not specified",
+      "Defined",
       "Narrow",
       "Medium",
       "Wide"
@@ -352,12 +367,14 @@ window.STUDIO_OPTIONS = {
       "Narrow",
       "Medium",
       "Wide"
+      "Full"
     ],
     "shoulders": [
       "Not specified",
       "Narrow",
       "Average",
       "Broad"
+      "Proportionate to hips"
     ]
   },
   "rules": {
