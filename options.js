@@ -239,6 +239,7 @@ window.STUDIO_OPTIONS = {
     ],
     "pose": [
       "Standing confidently",
+      "Standing straight",
       "Hands on waist",
       "One hand on hip",
       "Arms gently crossed",
@@ -366,14 +367,14 @@ window.STUDIO_OPTIONS = {
       "Not specified",
       "Narrow",
       "Medium",
-      "Wide"
+      "Wide",
       "Full"
     ],
     "shoulders": [
       "Not specified",
       "Narrow",
       "Average",
-      "Broad"
+      "Broad",
       "Proportionate to hips"
     ]
   },
