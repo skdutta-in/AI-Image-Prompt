@@ -142,6 +142,8 @@ window.STUDIO_OPTIONS = {
     "pattern": [
       "Solid colour",
       "Floral print",
+      "Single side floral print",
+      "Double side floral print",
       "Geometric print",
       "Abstract print",
       "Stripes",
