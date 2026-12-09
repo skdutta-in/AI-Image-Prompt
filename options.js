@@ -20,6 +20,7 @@ window.STUDIO_OPTIONS = {
       "Chubby",
       "Curvy",
       "Plus-size",
+      "Voluptuous",
       "Plush / soft full-figured",
       "Full-figured",
       "Athletic"
@@ -27,19 +28,24 @@ window.STUDIO_OPTIONS = {
     "figure": [
       "User-defined / natural",
       "Hourglass",
+      "Inverted Hourglass",
       "Pear-shaped",
       "Apple-shaped",
+      "Oval",
       "Rectangle",
       "Inverted triangle"
     ],
     "skin": [
       "User-defined",
+      "Very Fair",
       "Fair",
+      "Wheatish",
       "Light",
       "Medium",
       "Olive",
       "Tan",
       "Deep brown",
+      "Dusky",
       "Dark"
     ],
     "hair": [
@@ -70,6 +76,7 @@ window.STUDIO_OPTIONS = {
       "T-shirt",
       "Blouse",
       "Shirt",
+      "Bra",
       "Body-hugging bodysuit",
       "Saree blouse",
       "Salwar kameez top",
@@ -85,6 +92,7 @@ window.STUDIO_OPTIONS = {
       "Not specified",
       "Fitted jeans",
       "Leggings",
+      "Panty",
       "Mini skirt",
       "Midi skirt",
       "Maxi skirt",
@@ -241,6 +249,7 @@ window.STUDIO_OPTIONS = {
     ],
     "pose": [
       "Standing confidently",
+      "Standing straight",
       "Hands on waist",
       "One hand on hip",
       "Arms gently crossed",
