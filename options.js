@@ -10,6 +10,13 @@ window.STUDIO_OPTIONS = {
       "South Indian",
       "North Indian",
       "Western",
+      "German",
+      "Greek",
+      "Russian",
+      "Chinese",
+      "Japanese",
+      "Korean",
+      "African",
       "Custom"
     ],
     "body": [
@@ -37,7 +44,9 @@ window.STUDIO_OPTIONS = {
     ],
     "skin": [
       "User-defined",
+      "Porcelain fair"
       "Very Fair",
+      "Ivory",
       "Fair",
       "Light",
       "Medium",
@@ -122,6 +131,7 @@ window.STUDIO_OPTIONS = {
       "Leather jacket",
       "Leather shirt",
       "Bra",
+      "Plunge",
       "Lingerie",
       "Saree blouse",
       "Lehenga blouse",
@@ -308,9 +318,9 @@ window.STUDIO_OPTIONS = {
       "Full-length runway composition"
     ],
     "ratio": [
-      "4:5 portrait",
-      "2:3 portrait",
       "9:16 vertical",
+      "4:5 portrait",
+      "2:3 portrait",    
       "1:1 square",
       "3:2 landscape",
       "16:9 landscape"
@@ -363,6 +373,8 @@ window.STUDIO_OPTIONS = {
       "Hands loosely clasped",
       "Adjusting jacket",
       "Holding sunglasses",
+      "One Knee Up Pose",
+      "Half-Kneeling Pose",
       "Looking back while walking"
     ],
     "background": [
@@ -405,6 +417,8 @@ window.STUDIO_OPTIONS = {
       "Seaside resort",
       "Neutral seamless backdrop",
       "Modern staircase",
+      "Luxury kitchen",
+      "Luxury Bathroom",
       "Soft pastel studio"
     ],
     "topPattern": [
@@ -439,21 +453,25 @@ window.STUDIO_OPTIONS = {
       "Not specified",
       "Small",
       "Medium",
-      "Full"
+      "Full",
+      "Huge"
     ],
     "waist": [
       "Not specified",
       "Defined",
       "Narrow",
+      "Slim",
       "Medium",
-      "Wide"
+      "Wide",
+      "Huge"
     ],
     "hip": [
       "Not specified",
       "Narrow",
       "Medium",
       "Wide",
-      "Full"
+      "Full",
+      "Huge"
     ],
     "shoulders": [
       "Not specified",
@@ -496,7 +514,16 @@ window.STUDIO_OPTIONS = {
       "Bodycon midi dress",
       "Leather midi dress",
       "Maxi dress",
-      "Bodycon maxi dress",
+      "Night dress",
+      "Lingerie",
+      "Police uniform",
+      "Student uniform",
+      "Doctor uniform",
+      "Nurse uniform",
+      "Military uniform",
+      "Swimsuit",
+      "Gym uniform",
+      "Yoga uniform",
       "Custom dress"
     ],
     "faceShape": [
@@ -546,6 +573,9 @@ window.STUDIO_OPTIONS = {
       "Watch",
       "Belt",
       "Handbag",
+      "Gloves",
+      "Socks",
+      "Mask",
       "Scarf / dupatta"
     ],
     "dressColor": [
