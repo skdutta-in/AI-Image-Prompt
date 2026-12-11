@@ -44,7 +44,7 @@ window.STUDIO_OPTIONS = {
     ],
     "skin": [
       "User-defined",
-      "Porcelain fair"
+      "Porcelain fair",
       "Very Fair",
       "Ivory",
       "Fair",
