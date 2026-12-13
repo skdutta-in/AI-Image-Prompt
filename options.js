@@ -1226,6 +1226,7 @@ window.STUDIO_OPTIONS = {
       "Military uniform",
       "Gym uniform",
       "Yoga uniform",
+      "Student uniform",
       "Sequin evening gown",
       "Ball gown",
       "Cocktail dress",
