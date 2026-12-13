@@ -675,6 +675,7 @@ window.STUDIO_OPTIONS = {
       "Sophisticated expression"
     ],
     "gesture": [
+      "Natural relaxed hands",
       "Holding a handbag",
       "One hand holding sunglasses",
       "Holding saree pallu",
@@ -699,7 +700,6 @@ window.STUDIO_OPTIONS = {
       "One hand in pocket",
       "Both hands in pockets",
       "One hand on thigh",
-      "Natural relaxed hands",
       "Arms gently crossed",
       "Hands behind back",
       "One hand on railing",
@@ -1226,7 +1226,7 @@ window.STUDIO_OPTIONS = {
       "Military uniform",
       "Gym uniform",
       "Yoga uniform",
-      "Student uniform",
+      "School uniform",
       "Sequin evening gown",
       "Ball gown",
       "Cocktail dress",
